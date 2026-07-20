@@ -46,7 +46,7 @@ const About = () => {
             className="lg:w-1/2 text-lg text-gray-300 leading-relaxed space-y-6"
           >
             <p>
-              I am a motivated and detail-oriented <span className="text-neonBlue font-semibold">B.Tech student</span> with a strong interest in Data Analytics and Business Intelligence. 
+              I am a motivated and detail-oriented <span className="text-neonBlue font-semibold">B.Tech Graduate</span> with a strong interest in Data Analytics and Business Intelligence. 
             </p>
             <p>
               Passionate about working with complex datasets, I specialize in creating intuitive dashboards and generating meaningful business insights that drive strategic decisions.
@@ -57,7 +57,7 @@ const About = () => {
           </motion.div>
 
           <div className="lg:w-1/2 grid grid-cols-2 gap-6 w-full">
-            <StatCard icon={Target} title="B.Tech Student" value="2026" index={0} />
+            <StatCard icon={Target} title="B.Tech Graduate" value="2026" index={0} />
             <StatCard icon={Database} title="Data Analytics" value="Learner" index={1} />
             <StatCard icon={BarChart3} title="Dashboard" value="Enthusiast" index={2} />
             <StatCard icon={Lightbulb} title="Problem" value="Solver" index={3} />

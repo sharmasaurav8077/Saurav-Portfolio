@@ -35,9 +35,11 @@ const TimelineItem = ({ year, title, subtitle, score, icon: Icon, isLast, index 
       <span className="text-neonPurple font-bold tracking-wider text-sm mb-2 block">{year}</span>
       <h3 className="text-2xl font-bold text-white mb-2">{title}</h3>
       <p className="text-gray-400 text-lg mb-2">{subtitle}</p>
-      <div className="inline-block px-3 py-1 bg-white/5 border border-white/10 rounded text-neonBlue font-medium text-sm">
-        {score}
-      </div>
+      {score && (
+        <div className="inline-block px-3 py-1 bg-white/5 border border-white/10 rounded text-neonBlue font-medium text-sm">
+          {score}
+        </div>
+      )}
     </motion.div>
   </div>
 );
@@ -48,21 +50,18 @@ const Education = () => {
       year: "2022 - 2026",
       title: "B.Tech in Computer Science Engineering",
       subtitle: "DR. K.N Modi Institute of Engineering & Technology",
-      score: "CGPA: 6.5",
       icon: GraduationCap
     },
     {
       year: "2022",
       title: "Intermediate",
-      subtitle: "State Board / CBSE",
-      score: "Percentage: 62.5%",
+      subtitle: "CBSE Board",
       icon: BookOpen
     },
     {
       year: "2020",
       title: "High School",
-      subtitle: "State Board / CBSE",
-      score: "Percentage: 58%",
+      subtitle: "CBSE Board",
       icon: Award
     }
   ];
