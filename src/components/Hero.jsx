@@ -4,6 +4,8 @@ import { TypeAnimation } from 'react-type-animation';
 import { Download, Mail, Eye } from 'lucide-react';
 import profileImg from '../assets/1.png';
 
+import resumePdf from '../assets/Resume.pdf';
+
 const Hero = () => {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
@@ -49,7 +51,7 @@ const Hero = () => {
               <Eye size={20} />
               View Projects
             </a>
-            <a href="/resume.pdf" target="_blank" className="glass-btn px-6 py-3 rounded-full flex items-center gap-2 text-white font-medium hover:text-neonPurple">
+            <a href={resumePdf} target="_blank" rel="noopener noreferrer" className="glass-btn px-6 py-3 rounded-full flex items-center gap-2 text-white font-medium hover:text-neonPurple">
               <Download size={20} />
               Download Resume
             </a>
